@@ -27,5 +27,7 @@ and language models, and I measure them: every project below reports its results
 | --- | --- |
 | [**quadruped-leg-dynamics**](https://github.com/Matt1365/quadruped-leg-dynamics) | Kinematics, URDF, Euler–Lagrange dynamics and Drake simulation of a quadruped leg, each cross-checked against Pinocchio |
 | [**double-pendulum-dynamics**](https://github.com/Matt1365/double-pendulum-dynamics) | Double pendulum from the Euler–Lagrange equations (SymPy) with a hand-written RK4 integrator, validated by energy conservation and against SciPy |
+| [**lipm-footstep-planner**](https://github.com/Matt1365/lipm-footstep-planner) | Humanoid walking with the Linear Inverted Pendulum Model: closed-form DCM / capture-point planning with double support, start and stop at rest; DCM feedback with the ZMP limited to the feet and a push-recovery study (lateral pushes up to 0.18–0.29 m/s survived); 3D animation |
+| [**rimless-wheel-walking**](https://github.com/Matt1365/rimless-wheel-walking) | Passive dynamic walking as a hybrid system: event-based simulation, closed-form Poincaré return map and stability (error × 0.5 per step, simulation matches theory to 10⁻⁹); shows that explicit Euler converges to a wrong gait; animation and parameter study |
 
 <sub>Browse by area: [aerodynamics](https://github.com/search?q=user%3AMatt1365+topic%3Aaerodynamics&type=repositories) · [RAG / LLM](https://github.com/search?q=user%3AMatt1365+topic%3Arag&type=repositories) · [robotics](https://github.com/search?q=user%3AMatt1365+topic%3Arobotics&type=repositories)</sub>
