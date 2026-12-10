@@ -16,6 +16,7 @@ and language models, and I measure them: every project below reports its results
 | Project | What it shows |
 | --- | --- |
 | [**cfd-surrogate-airfoil**](https://github.com/Matt1365/cfd-surrogate-airfoil) | Automated OpenFOAM sweep (40 RANS runs, angle of attack × Reynolds number) and a Gaussian-process surrogate that predicts lift and drag in milliseconds; validated on held-out Reynolds numbers and angles (Cl error < 0.001) |
+| [**wind-blade-erosion-aep**](https://github.com/Matt1365/wind-blade-erosion-aep) | Leading-edge erosion of the IEA 15 MW turbine: own structured O-grid generator, OpenFOAM RANS polars (k-ω SST and γ-Re_θ transition, mesh study, validated against the reference polar), BEM rotor model and Weibull AEP; roughness costs 0.7–1.5 % of annual energy; flow animations and a 12-page paper-style report |
 
 ### 🤖 AI · LLM & Retrieval-Augmented Generation
 | Project | What it shows |
