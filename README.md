@@ -26,7 +26,7 @@ and language models, and I measure them: every project below reports its results
 ### 🦿 Robotics & Dynamics
 | Project | What it shows |
 | --- | --- |
-| [**quadruped-leg-dynamics**](https://github.com/Matt1365/quadruped-leg-dynamics) | Kinematics, URDF, Euler–Lagrange dynamics and Drake simulation of a quadruped leg, each cross-checked against Pinocchio |
+| [**quadruped-leg-dynamics**](https://github.com/Matt1365/quadruped-leg-dynamics) | Unitree Go2 from one leg to the full quadruped in MuJoCo: closed-form kinematics and Newton–Euler dynamics verified against the official model to round-off; 25 cm single-leg jump and regulated hopping under real motor limits; model-based trot at 1 m/s, turning and push recovery (260 N trotting vs. 120 N standing); slow-motion 3D animations and a 42-page report |
 | [**double-pendulum-dynamics**](https://github.com/Matt1365/double-pendulum-dynamics) | Double pendulum from the Euler–Lagrange equations (SymPy) with a hand-written RK4 integrator, validated by energy conservation and against SciPy |
 | [**lipm-footstep-planner**](https://github.com/Matt1365/lipm-footstep-planner) | Humanoid walking with the Linear Inverted Pendulum Model: closed-form DCM / capture-point planning with double support, start and stop at rest; DCM feedback with the ZMP limited to the feet and a push-recovery study (lateral pushes up to 0.18–0.29 m/s survived); 3D animation |
 | [**rimless-wheel-walking**](https://github.com/Matt1365/rimless-wheel-walking) | Passive dynamic walking as a hybrid system: event-based simulation, closed-form Poincaré return map and stability (error × 0.5 per step, simulation matches theory to 10⁻⁹); shows that explicit Euler converges to a wrong gait; animation and parameter study |
