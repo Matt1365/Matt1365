@@ -23,6 +23,13 @@ and language models, and I measure them: every project below reports its results
 | --- | --- |
 | [**wind-energy-rag**](https://github.com/Matt1365/wind-energy-rag) | Bilingual (de/en) question answering over wind energy laws and technical reports: dense, BM25, hybrid and late-interaction retrieval compared on a 48-question test set; cited answers from a local LLM (88 % correct, 6/6 unanswerable questions declined); guardrails, REST API, Docker, CI |
 
+### 🎯 Optimal Control of Underactuated Robots — report series R1–R3
+| Project | What it shows |
+| --- | --- |
+| [**pendulum-swingup-dp**](https://github.com/Matt1365/pendulum-swingup-dp) | **R1** · Torque-limited pendulum swing-up: value iteration (global policy in 0.08 s) vs. control-limited DDP with TVLQR; an EKF lifts robust success from 77.5 % to 99.5 %; swing-up to both sides and recovery from ±3 N m s pushes; verified against written requirements; 3D animations and report |
+| [**acromonk-brachiation-trajopt**](https://github.com/Matt1365/acromonk-brachiation-trajopt) | **R2** · Two-link brachiating robot (AcroMonk): swing to the next rod by direct collocation with a clearance constraint from the hook mesh; open loop misses by 318 mm, TVLQR with delay compensation catches the rod in 100 % of 150 Monte Carlo trials; mesh-based 3D animations and report |
+| [**quadrotor-nmpc-acados**](https://github.com/Matt1365/quadrotor-nmpc-acados) | **R3** · Planar quadrotor with nonlinear MPC in acados (real-time iteration, 50 Hz, < 5 ms per solve): thrust and pitch limits, offset-free control in wind by disturbance estimation (1 N gust: 23 cm → 0.5 cm), obstacle avoidance; Monte Carlo success 5 % → 95 %; 3D animations and report |
+
 ### 🦿 Robotics & Dynamics
 | Project | What it shows |
 | --- | --- |
