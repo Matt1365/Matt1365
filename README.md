@@ -26,7 +26,7 @@ LinkedIn: [Mahdi Asqarian](https://www.linkedin.com/in/mahdi-asqarian-8751aa299/
   - [Part 2, atmospheric boundary layer](https://github.com/Matt1365/wake-steering-cfd/commit/9471366): log-law inflow over the sea surface. The yawed wake tilts,
     the best yaw angle drops to 20 degrees and the gain to 0.5 %. A sensitivity run shows that the
     3.6 times higher eddy viscosity near the ground is the main reason.
-  - [Part 3, report](https://github.com/Matt1365/wake-steering-cfd/blob/main/report/wake_steering_iea15mw_report.docx): a thesis-style write-up of both parts, about 55 pages with a literature review,
+  - [Part 3, report](https://github.com/Matt1365/wake-steering-cfd/blob/main/report/wake_steering_iea15mw_report.pdf): a thesis-style write-up of both parts, about 55 pages with a literature review,
     theory, verification, discussion and 50 references.
 
 ## Language models and retrieval
