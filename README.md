@@ -26,6 +26,8 @@ LinkedIn: [Mahdi Asqarian](https://www.linkedin.com/in/mahdi-asqarian-8751aa299/
   - Part 2, atmospheric boundary layer: log-law inflow over the sea surface. The yawed wake tilts,
     the best yaw angle drops to 20 degrees and the gain to 0.5 %. A sensitivity run shows that the
     3.6 times higher eddy viscosity near the ground is the main reason.
+  - Part 3, report: a thesis-style write-up of both parts, about 55 pages with a literature review,
+    theory, verification, discussion and 50 references.
 
 ## Language models and retrieval
 
