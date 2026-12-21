@@ -28,6 +28,12 @@ LinkedIn: [Mahdi Asqarian](https://www.linkedin.com/in/mahdi-asqarian-8751aa299/
     3.6 times higher eddy viscosity near the ground is the main reason.
   - [Part 3, report](https://github.com/Matt1365/wake-steering-cfd/blob/main/report/wake_steering_iea15mw_report.pdf): a thesis-style write-up of both parts, about 55 pages with a literature review,
     theory, verification, discussion and 50 references.
+- [wind-turbine-digital-twin](https://github.com/Matt1365/wind-turbine-digital-twin): Digital twin of
+  the IEA 15 MW offshore turbine with OpenFAST and the ROSCO controller, extended in steps:
+  - [Part 1, physics twin](https://github.com/Matt1365/wind-turbine-digital-twin/blob/5ec39f3/README.md): steady wind from 3 to 25 m/s, wind steps and 600 s of turbulence. The twin
+    holds rated power at 15.00 MW, with a rated rotor speed of 7.56 rpm against 7.52 rpm in the
+    reference. In turbulence at 18 m/s the rotor overspeeds by 14 %, the target of the controller
+    tuning in a later part.
 
 ## Language models and retrieval
 
