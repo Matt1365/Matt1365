@@ -5,7 +5,7 @@ aerodynamics and numerical fluid mechanics, and I hold a data science qualificat
 projects where simulation and machine learning meet, mostly in wind energy and robotics. Each
 repository contains the code, the results and the limits of the method.
 
-Tools: Python, OpenFOAM, PyTorch, TensorFlow, scikit-learn, pandas, NumPy, Matplotlib, Docker, FastAPI, Git
+Tools: Python, OpenFOAM, OpenFAST, MuJoCo, Drake, PyTorch, TensorFlow, scikit-learn, pandas, NumPy, Matplotlib, Docker, FastAPI, Git
 
 LinkedIn: [Mahdi Asqarian](https://www.linkedin.com/in/mahdi-asqarian-8751aa299/)
 
@@ -63,6 +63,18 @@ Legged robots and dynamics:
   from one leg to the full robot. Kinematics and Newton-Euler dynamics checked against the official
   model, a 25 cm jump, and a model-based trot at 1 m/s with turning and push recovery. Includes a
   42-page report.
+- [humanoid-footstep-miqp](https://github.com/Matt1365/humanoid-footstep-miqp): Footstep planning for the
+  Unitree G1 humanoid as a mixed-integer quadratic program, solved to global optimality, and the whole-body
+  walk of the G1 in MuJoCo (pendulum walking, ZMP, inverse kinematics). Built in stages:
+  - [Stage 1, planner and walking](https://github.com/Matt1365/humanoid-footstep-miqp/blob/f2e335c/README.md): stepping-stone planner with branch and bound, a study of
+    step length, solve time and big-M, and a stance-width model that stops the feet from crossing
+    (6 of 11 stances crossed with the usual square reach model).
+  - [Stage 2, whole sole on the stone](https://github.com/Matt1365/humanoid-footstep-miqp/blob/28751e6/README.md): with a point foot, 16 of 22 soles hung partly over
+    a stone edge; a linear sole constraint and a course sized for the G1 put every sole fully on a stone.
+  - [Stage 3, heights, stairs, obstacles and turns](https://github.com/Matt1365/humanoid-footstep-miqp/blob/76fff9b/README.md): stairs, a bar to step over, a 90 degree
+    turn and a random stone field, with foot yaw and a rotation-aware reach model that stay linear.
+    SCIP solves these problems in 2 to 20 s, and every swing foot clears the terrain by 5 cm.
+    Includes a 46-page report.
 - [lipm-footstep-planner](https://github.com/Matt1365/lipm-footstep-planner): Humanoid walking with the
   Linear Inverted Pendulum Model and capture-point planning, with a push-recovery study.
 - [rimless-wheel-walking](https://github.com/Matt1365/rimless-wheel-walking): Passive dynamic walking as
