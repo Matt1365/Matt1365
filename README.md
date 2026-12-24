@@ -34,6 +34,10 @@ LinkedIn: [Mahdi Asqarian](https://www.linkedin.com/in/mahdi-asqarian-8751aa299/
     holds rated power at 15.00 MW, with a rated rotor speed of 7.56 rpm against 7.52 rpm in the
     reference. In turbulence at 18 m/s the rotor overspeeds by 14 %, the target of the controller
     tuning in a later part.
+  - [Part 2, simulation database](https://github.com/Matt1365/wind-turbine-digital-twin/blob/dfa9988/README.md): 79 turbulent
+    simulations over wind speed, turbulence, shear and yaw, with rainflow fatigue loads. Turbulence intensity
+    drives the fatigue loads above rated (rank correlation up to +0.87), 20 % of the cases take the rotor above
+    110 % of rated speed, and the power of a misaligned rotor falls with cos^2.87 of the yaw angle, 24 % less at 25 degrees.
 
 ## Language models and retrieval
 
