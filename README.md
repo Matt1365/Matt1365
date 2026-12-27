@@ -51,6 +51,10 @@ LinkedIn: [Mahdi Asqarian](https://www.linkedin.com/in/mahdi-asqarian-8751aa299/
   - [Part 2, turbulence models and wake](https://github.com/Matt1365/automotive-aero-cfd/blob/89e8f92/README.md): six models compared without stilts. Realizable
     k-epsilon and SA-IDDES come within 3 % of the experiment at 35 degrees; the Reynolds-stress model diverged there.
     Flow fields, the mesh-generation steps and an animation of the unsteady wake.
+  - [Part 3, 3D vortices and drag surrogate](https://github.com/Matt1365/automotive-aero-cfd/blob/85df5a7/README.md): Q-criterion animations of the wake, and drag
+    models trained on 500 shapes of the open AhmedML dataset (Gaussian process R2 0.88). Near the critical slant
+    angle the data hold two flow regimes, which a smooth regression cannot separate.
+    ![machine learning](https://img.shields.io/badge/machine_learning-Gaussian_process,_LightGBM-2b6cb0)
 
 ## Language models and retrieval
 
