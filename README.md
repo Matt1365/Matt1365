@@ -38,6 +38,10 @@ LinkedIn: [Mahdi Asqarian](https://www.linkedin.com/in/mahdi-asqarian-8751aa299/
     simulations over wind speed, turbulence, shear and yaw, with rainflow fatigue loads. Turbulence intensity
     drives the fatigue loads above rated (rank correlation up to +0.87), 20 % of the cases take the rotor above
     110 % of rated speed, and the power of a misaligned rotor falls with cos^2.87 of the yaw angle, 24 % less at 25 degrees.
+  - [Part 3, surrogate models](https://github.com/Matt1365/wind-turbine-digital-twin/blob/4b576e7/README.md): Gaussian process, neural-network ensemble, quadratic
+    surface and a wind-speed table, trained on the database and tested on 16 new simulations. The Gaussian
+    process is best for 11 of 12 outputs, with a mean-power error of 2.5 % on the new cases against a noise
+    floor of 5.5 %, and one evaluation takes about 2 microseconds instead of 244 s.
 
 ## Language models and retrieval
 
