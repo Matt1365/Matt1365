@@ -14,6 +14,7 @@ LinkedIn: [Mahdi Asqarian](https://www.linkedin.com/in/mahdi-asqarian-8751aa299/
 - [cfd-surrogate-airfoil](https://github.com/Matt1365/cfd-surrogate-airfoil): OpenFOAM sweep of 40 RANS
   runs over angle of attack and Reynolds number, with a Gaussian-process surrogate that predicts lift
   and drag. The lift error on held-out cases is below 0.001.
+  ![machine learning](https://img.shields.io/badge/machine_learning-Gaussian_process-2b6cb0)
 - [wind-blade-erosion-aep](https://github.com/Matt1365/wind-blade-erosion-aep): Leading-edge erosion on
   the IEA 15 MW blade. My own O-grid mesh generator, OpenFOAM polars (k-omega SST and a transition
   model), a BEM rotor model and the annual energy production. Erosion costs 0.7 to 1.5 % of the
@@ -42,6 +43,7 @@ LinkedIn: [Mahdi Asqarian](https://www.linkedin.com/in/mahdi-asqarian-8751aa299/
     surface and a wind-speed table, trained on the database and tested on 16 new simulations. The Gaussian
     process is best for 11 of 12 outputs, with a mean-power error of 2.5 % on the new cases against a noise
     floor of 5.5 %, and one evaluation takes about 2 microseconds instead of 244 s.
+    ![machine learning](https://img.shields.io/badge/machine_learning-Gaussian_process,_neural--network_ensemble-2b6cb0)
 
 - [automotive-aero-cfd](https://github.com/Matt1365/automotive-aero-cfd): Automotive aerodynamics with OpenFOAM
   on the Ahmed body, from a validated baseline towards active flow control. Published in steps:
@@ -63,6 +65,7 @@ LinkedIn: [Mahdi Asqarian](https://www.linkedin.com/in/mahdi-asqarian-8751aa299/
   retrieval compared on 48 test questions. A local language model answers with citations: 88 % of the
   answers are correct, and all 6 questions that the documents cannot answer were declined. REST API,
   Docker and CI.
+  ![machine learning](https://img.shields.io/badge/machine_learning-dense_and_late--interaction_retrieval,_language_model-2b6cb0)
 
 ## Robotics and dynamics
 
