@@ -43,6 +43,12 @@ LinkedIn: [Mahdi Asqarian](https://www.linkedin.com/in/mahdi-asqarian-8751aa299/
     process is best for 11 of 12 outputs, with a mean-power error of 2.5 % on the new cases against a noise
     floor of 5.5 %, and one evaluation takes about 2 microseconds instead of 244 s.
 
+- [automotive-aero-cfd](https://github.com/Matt1365/automotive-aero-cfd): Automotive aerodynamics with OpenFOAM
+  on the Ahmed body, from a validated baseline towards active flow control. Published in steps:
+  - [Part 1, set-up and mesh study](https://github.com/Matt1365/automotive-aero-cfd/blob/f4ceea1/README.md): four meshes up to 2.2 million cells
+    at 25 and 35 degree slant. At 35 degrees the drag converges with an observed order of 2.7; without the
+    stilts it is 1.3 % above the experiment, at 25 degrees 3.1 %.
+
 ## Language models and retrieval
 
 - [wind-energy-rag](https://github.com/Matt1365/wind-energy-rag): Question answering in German and
