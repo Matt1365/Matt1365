@@ -48,6 +48,9 @@ LinkedIn: [Mahdi Asqarian](https://www.linkedin.com/in/mahdi-asqarian-8751aa299/
   - [Part 1, set-up and mesh study](https://github.com/Matt1365/automotive-aero-cfd/blob/f4ceea1/README.md): four meshes up to 2.2 million cells
     at 25 and 35 degree slant. At 35 degrees the drag converges with an observed order of 2.7; without the
     stilts it is 1.3 % above the experiment, at 25 degrees 3.1 %.
+  - [Part 2, turbulence models and wake](https://github.com/Matt1365/automotive-aero-cfd/blob/89e8f92/README.md): six models compared without stilts. Realizable
+    k-epsilon and SA-IDDES come within 3 % of the experiment at 35 degrees; the Reynolds-stress model diverged there.
+    Flow fields, the mesh-generation steps and an animation of the unsteady wake.
 
 ## Language models and retrieval
 
