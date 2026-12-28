@@ -48,8 +48,8 @@ LinkedIn: [Mahdi Asqarian](https://www.linkedin.com/in/mahdi-asqarian-8751aa299/
 - [automotive-aero-cfd](https://github.com/Matt1365/automotive-aero-cfd): Automotive aerodynamics with OpenFOAM
   on the Ahmed body, from a validated baseline towards active flow control. Published in steps:
   - [Part 1, set-up and mesh study](https://github.com/Matt1365/automotive-aero-cfd/blob/f4ceea1/README.md): four meshes up to 2.2 million cells
-    at 25 and 35 degree slant. At 35 degrees the drag converges with an observed order of 2.7; without the
-    stilts it is 1.3 % above the experiment, at 25 degrees 3.1 %.
+    at 25 and 35 degree slant. At 35 degrees the drag converges with an observed order of 2.8; without the
+    stilts it is 1.4 % above the experiment, at 25 degrees 3.1 %.
   - [Part 2, turbulence models and wake](https://github.com/Matt1365/automotive-aero-cfd/blob/89e8f92/README.md): six models compared without stilts. Realizable
     k-epsilon and SA-IDDES come within 3 % of the experiment at 35 degrees; the Reynolds-stress model diverged there.
     Flow fields, the mesh-generation steps and an animation of the unsteady wake.
@@ -57,6 +57,10 @@ LinkedIn: [Mahdi Asqarian](https://www.linkedin.com/in/mahdi-asqarian-8751aa299/
     models trained on 500 shapes of the open AhmedML dataset (Gaussian process R2 0.88). Near the critical slant
     angle the data hold two flow regimes, which a smooth regression cannot separate.
     ![machine learning](https://img.shields.io/badge/machine_learning-Gaussian_process,_LightGBM-2b6cb0)
+  - [Part 4, full report and regime-aware surrogate](https://github.com/Matt1365/automotive-aero-cfd/blob/main/report/automotive_aero_cfd_ahmed_body_report.pdf):
+    a 128-page report of the whole phase. The lift separates two flow states in the AhmedML data; a
+    state classifier plus one Gaussian process per state cuts the drag error by 26 % (R2 0.90).
+    ![machine learning](https://img.shields.io/badge/machine_learning-Gaussian_process_classifier-2b6cb0)
 
 ## Language models and retrieval
 
