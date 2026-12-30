@@ -44,6 +44,11 @@ LinkedIn: [Mahdi Asqarian](https://www.linkedin.com/in/mahdi-asqarian-8751aa299/
     process is best for 11 of 12 outputs, with a mean-power error of 2.5 % on the new cases against a noise
     floor of 5.5 %, and one evaluation takes about 2 microseconds instead of 244 s.
     ![machine learning](https://img.shields.io/badge/machine_learning-Gaussian_process,_neural--network_ensemble-2b6cb0)
+  - [Part 4, controller tuning](https://github.com/Matt1365/wind-turbine-digital-twin/blob/289eda6/README.md): multi-objective
+    tuning of the ROSCO controller with Optuna (36 trials of 3 OpenFAST runs each), checked on new turbulence
+    seeds, the IEC extreme operating gust and the wind steps of Part 1. On the new seeds the tuned controller
+    lowers the tower fore-aft fatigue load by 2.6 % and the pitch travel by 20 %, with energy within 0.03 %.
+    The speed-filter frequency, not a larger gain, explains 55 % of the overspeed variation.
 
 - [automotive-aero-cfd](https://github.com/Matt1365/automotive-aero-cfd): Automotive aerodynamics with OpenFOAM
   on the Ahmed body, from a validated baseline towards active flow control. Published in steps:
